@@ -1,6 +1,6 @@
-updated: '2026-11-24'
+updated: '2026-11-25'
 source: pricepertoken.com
-fetched: 20261124T000001
+fetched: 20261125T000001
 vendors:
   Ollama:
     qwen3.5:397b-cloud:
